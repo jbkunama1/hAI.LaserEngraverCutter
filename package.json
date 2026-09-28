@@ -1,0 +1,10 @@
+{
+  "name": "hai-laserengravercutter",
+  "version": "0.1.0",
+  "description": "Web-basierte Steuer- und CAM-Software fuer Lasercutter/-gravierer, container-first fuer Docker/Portainer.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}

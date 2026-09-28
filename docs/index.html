@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>hAI.LaserEngraverCutter 🔥</title>
+<style>
+  :root {
+    --bg1: #0f0c29;
+    --bg2: #302b63;
+    --bg3: #24243e;
+    --accent: #ff6b6b;
+    --accent2: #4ecdc4;
+    --card: rgba(255,255,255,0.06);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: linear-gradient(135deg, var(--bg1), var(--bg2), var(--bg3));
+    color: #f5f5f5;
+    min-height: 100vh;
+  }
+  header {
+    text-align: center;
+    padding: 4rem 1.5rem 2rem;
+  }
+  header h1 {
+    font-size: 2.6rem;
+    margin-bottom: 0.3rem;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  header p { opacity: 0.85; font-size: 1.1rem; }
+  .badges { margin-top: 1rem; }
+  .badges img { margin: 0.2rem; }
+  main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 1.5rem 4rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.2rem;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 16px;
+    padding: 1.5rem;
+    backdrop-filter: blur(6px);
+    transition: transform 0.2s ease;
+  }
+  .card:hover { transform: translateY(-4px); }
+  .card h3 { margin-top: 0; font-size: 1.2rem; }
+  .cta {
+    text-align: center;
+    margin: 3rem 0;
+  }
+  .cta a {
+    display: inline-block;
+    padding: 0.9rem 2rem;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    color: #10131a;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  footer {
+    text-align: center;
+    opacity: 0.6;
+    padding-bottom: 2rem;
+    font-size: 0.9rem;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h1>🔥 hAI.LaserEngraverCutter</h1>
+    <p>🎯 Web-basierte Steuer- &amp; CAM-Software für Lasercutter &amp; -gravierer</p>
+    <div class="badges">
+      <img src="https://github.com/jbkunama1/hAI.LaserEngraverCutter/actions/workflows/docker-publish.yml/badge.svg" alt="Build" />
+      <img src="https://img.shields.io/badge/ghcr.io-container-blue?logo=docker" alt="GHCR" />
+      <img src="https://img.shields.io/github/license/jbkunama1/hAI.LaserEngraverCutter" alt="License" />
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+      <h3>🖥️ Web-UI</h3>
+      <p>Steuerung direkt aus dem Browser – mobilfreundlich, für Werkstatt &amp; Homelab.</p>
+    </div>
+    <div class="card">
+      <h3>🐳 Container-first</h3>
+      <p>Fertiges Image auf <code>ghcr.io</code>, per Portainer-Stack in Minuten deployed.</p>
+    </div>
+    <div class="card">
+      <h3>🔌 Firmware</h3>
+      <p>Geplante Unterstützung für Grbl, Grbl-ESP32 &amp; Smoothieware.</p>
+    </div>
+    <div class="card">
+      <h3>♻️ CI/CD</h3>
+      <p>Automatischer Build &amp; Push bei jedem Commit auf <code>main</code>.</p>
+    </div>
+    <div class="card">
+      <h3>🧠 hAI-Integration</h3>
+      <p>Später: KI-gestützte Layout- &amp; Nesting-Optimierung für effizientere Jobs.</p>
+    </div>
+    <div class="card">
+      <h3>📊 Observability</h3>
+      <p>Logs &amp; Health-Checks für stabilen Dauerbetrieb.</p>
+    </div>
+  </main>
+
+  <div class="cta">
+    <a href="https://github.com/jbkunama1/hAI.LaserEngraverCutter">💻 Zum Repository auf GitHub</a>
+  </div>
+
+  <footer>
+    Made with ❤️ and 🔥 by <a href="https://github.com/jbkunama1" style="color:#4ecdc4">@jbkunama1</a> · Inspiriert von <a href="https://github.com/LaserWeb/LaserWeb4" style="color:#4ecdc4">LaserWeb4</a>
+  </footer>
+</body>
+</html>
